@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"/Users/trongkhiem/.nvm/versions/node/v22.23.1/bin/node /Users/trongkhiem/Developer/workspace/dm-mcf/mfe-cart/node_modules/typescript/bin/tsc --project /Users/trongkhiem/Developer/workspace/dm-mcf/mfe-cart/node_modules/.federation/tsconfig.02ce166cac7c42af3d4e0ce749f40af9.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "/Users/trongkhiem/.nvm/versions/node/v22.23.1/bin/node /Users/trongkhiem/Developer/workspace/dm-mcf/mfe-cart/node_modules/typescript/bin/tsc --project /Users/trongkhiem/Developer/workspace/dm-mcf/mfe-cart/node_modules/.federation/tsconfig.02ce166cac7c42af3d4e0ce749f40af9.json"
+    },
+    "timestamp": 1797076609264
+  }
+}

@@ -1,0 +1,39 @@
+npm notice run mfe-catalog@0.0.0 build
+npm notice run tsc -b && vite build
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 94 modules transformed.
+rendering chunks...
+[ Module Federation DTS ] Error: Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001
+args: {"cmd":"/Users/trongkhiem/.nvm/versions/node/v22.23.1/bin/node /Users/trongkhiem/Developer/workspace/dm-mcf/mfe-catalog/node_modules/typescript/bin/tsc --project /Users/trongkhiem/Developer/workspace/dm-mcf/mfe-catalog/node_modules/.federation/tsconfig.b45301fe72012b458d5481bce64384d8.json"}
+View the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001
+    at file:///Users/trongkhiem/Developer/workspace/dm-mcf/mfe-catalog/node_modules/@module-federation/dts-plugin/dist/esm/expose-rpc-B0rqtOKP.mjs:650:11
+    at logAndReport (file:///Users/trongkhiem/Developer/workspace/dm-mcf/mfe-catalog/node_modules/@module-federation/error-codes/dist/node.mjs:25:9)
+    at compileTs (file:///Users/trongkhiem/Developer/workspace/dm-mcf/mfe-catalog/node_modules/@module-federation/dts-plugin/dist/esm/expose-rpc-B0rqtOKP.mjs:649:4)
+    at async DTSManager.generateTypes (file:///Users/trongkhiem/Developer/workspace/dm-mcf/mfe-catalog/node_modules/@module-federation/dts-plugin/dist/esm/expose-rpc-B0rqtOKP.mjs:912:4)
+    at async process.handleMessage (file:///Users/trongkhiem/Developer/workspace/dm-mcf/mfe-catalog/node_modules/@module-federation/dts-plugin/dist/esm/expose-rpc-B0rqtOKP.mjs:1566:13)
+computing gzip size...
+dist/index.html                                                                                                                                 1.42 kB │ gzip:  0.55 kB
+dist/assets/mf-entry-bootstrap-0-fca71b32.js                                                                                                    2.16 kB
+dist/assets/index-ClJnVrVa.css                                                                                                                  1.63 kB │ gzip:  0.77 kB
+dist/assets/Catalog-BeGQCQE0.js                                                                                                                 0.04 kB │ gzip:  0.06 kB
+dist/assets/helpers-DP7NZLG3.js                                                                                                                 0.08 kB │ gzip:  0.10 kB
+dist/assets/dist-BPv7ZQz6.js                                                                                                                    0.29 kB │ gzip:  0.22 kB
+dist/assets/_virtual_mf___mfe_internal__catalogApp__mf_owner__105923172883599__prebuild__react_mf_1_jsx_mf_2_runtime__prebuild__-Dcn_p_kj.js    0.54 kB │ gzip:  0.35 kB
+dist/assets/rolldown-runtime-Dl_DZoUm.js                                                                                                        0.59 kB │ gzip:  0.35 kB
+dist/assets/_virtual_mf___mfe_internal__catalogApp__mf_owner__105923172883599__prebuild__react_mf_2_dom__prebuild__-DCa-kBoc.js                 0.76 kB │ gzip:  0.39 kB
+dist/assets/Catalog-okXizRDW.js                                                                                                                 0.89 kB │ gzip:  0.57 kB
+dist/assets/index-V_54Jrz8.js                                                                                                                   0.94 kB │ gzip:  0.55 kB
+dist/assets/pendingShares-7ig2Hqt4.js                                                                                                           1.49 kB │ gzip:  0.84 kB
+dist/assets/_virtual_mf___mfe_internal__catalogApp__mf_owner__105923172883599__prebuild__react__prebuild__-CnGXhu9N.js                          1.73 kB │ gzip:  0.72 kB
+dist/assets/vite-preload-helper-DdBB-4Xk.js                                                                                                     1.75 kB │ gzip:  0.90 kB
+dist/assets/react-dom-BcZdzabq.js                                                                                                               3.89 kB │ gzip:  1.41 kB
+dist/assets/_virtual_mf-localSharedImportMap___mfe_internal__catalogApp__mf_owner__1-CDAsi-i_.js                                                4.55 kB │ gzip:  1.32 kB
+dist/assets/hostInit-CPzIVCsd.js                                                                                                                5.47 kB │ gzip:  2.32 kB
+dist/assets/_virtual_mf___mfe_internal__catalogApp__mf_owner__105923172883599__loadShare__shared-DEESLH_G.js                                    7.23 kB │ gzip:  2.13 kB
+dist/assets/react-BsTmKYot.js                                                                                                                   7.87 kB │ gzip:  3.01 kB
+dist/remoteEntry.js                                                                                                                            22.49 kB │ gzip:  7.54 kB
+dist/assets/utils-qsI1p8T2.js                                                                                                                  67.50 kB │ gzip: 20.02 kB
+dist/assets/_virtual_mf___mfe_internal__catalogApp__mf_owner__105923172883599__prebuild__react_mf_2_dom_mf_1_client__prebuild__-D6Lm0EP0.js   206.98 kB │ gzip: 64.92 kB
+
+✓ built in 670ms
