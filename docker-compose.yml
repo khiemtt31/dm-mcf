@@ -1,0 +1,27 @@
+services:
+  mfe-catalog:
+    container_name: mfe-catalog
+    build:
+      context: .
+      args:
+        APP_DIR: mfe-catalog
+    ports:
+      - "3001:80"
+
+  mfe-cart:
+    container_name: mfe-cart
+    build:
+      context: .
+      args:
+        APP_DIR: mfe-cart
+    ports:
+      - "3002:80"
+
+  host-shell:
+    container_name: host-shell
+    build:
+      context: .
+      args:
+        APP_DIR: host-shell
+    ports:
+      - "3000:80"
